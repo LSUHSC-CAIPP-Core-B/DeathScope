@@ -32,6 +32,7 @@ PACKAGE_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_MODEL_PATH = PACKAGE_ROOT / "models" / "pyroptosis" / "model_best.pth"
 DEFAULT_CLASSES_PATH = PACKAGE_ROOT / "models" / "pyroptosis" / "classes.json"
 DEFAULT_IMAGE_SIZE = 48
+#DEFAULT_ARCHITECTURE = "convnext_tiny"
 DEFAULT_ARCHITECTURE = "convnext_large.fb_in22k_ft_in1k"
 DEFAULT_MEAN = (0.5, 0.5, 0.5)
 DEFAULT_STD = (0.25, 0.25, 0.25)
