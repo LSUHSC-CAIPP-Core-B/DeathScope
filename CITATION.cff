@@ -6,13 +6,13 @@ authors:
   - family-names: Wang
     given-names: Jian
 repository-code: "https://github.com/LSUHSC-CAIPP-Core-B/DeathScope"
-abstract: "Label-free AI pipeline for single-cell detection and phenotyping of programmed cell death in Incucyte phase-contrast imaging."
+abstract: "High-throughput, time-resolved measurement of regulated cell death is central to infection biology, inflammation research, and drug screening, yet standard assays are often endpoint-based, reagent-intensive, and blind to spatiotemporal heterogeneity. Here we present DeathScope, a fluorescence-anchored AI workflow that detects death-associated morphologies directly in Incucyte phase-contrast time-lapse images. SYTOX Green–anchored annotations train a YOLOv8l detector for apoptosis- and necroptosis-associated morphologies, and Random Multicrop Heatmap inference aggregates overlapping crop-level detections into full-frame, class-specific consensus heatmaps, improving recovery of weak, irregular, or edge-localized events. Across cytokine- and virus-induced datasets in epithelial cells, fibroblasts, microglia, and macrophages, DeathScope reconstructed SYTOX Green–defined death kinetics and recovered expected dominant morphologies, including pathway-associated shifts during herpesvirus infection. A ConvNeXt extension separated pyroptosis from apoptosis in BMDMs. DeathScope provides a scalable, label-free morphological readout of regulated cell death that complements pathway-specific biochemical validation."
 license: "NOASSERTION"
 version: "0.1.0"
 date-released: 2026-04-30
 preferred-citation:
   type: article
-  title: "DeathScope: A High-Throughput YOLO-Powered Cell Death Detection in Incucyte Phase-Contrast Imaging"
+  title: "DeathScope: a label-free AI workflow for morphology-based profiling of regulated cell death in live-cell imaging"
   authors:
     - family-names: Wang
       given-names: Jian
