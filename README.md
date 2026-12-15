@@ -227,12 +227,12 @@ ConvNeXt classifier preparation, training, plotting, and prediction notebooks ar
 - overlay PNGs for visual inspection
 
 ## Limitations
+Several limitations define the current scope of DeathScope.
+- DeathScope was developed for 2D Incucyte phase-contrast imaging. Although the 10×-trained model was evaluated on 20× images without fine-tuning, its transfer to other imaging   platforms remains unvalidated, and application to 3D cultures or in vivo imaging would require new modality-specific training data, substantial model development, and independent validation.
+- Although DeathScope operates without fluorescent labels at inference, model development relied on SYTOX Green-anchored annotations; therefore, the approach should be considered fluorescence-anchored rather than entirely label-free. 
+- RMH improves full-frame recovery by repeated crop-level sampling and consensus aggregation, but it does not modify the underlying YOLOv8l detector or increase intrinsic single-crop class certainty. 
+- The ConvNeXt pyroptosis module was trained and validated in BMDMs treated with LPS/nigericin or TNF/cycloheximide, and additional cell types, infection-triggered pyroptosis models, temporal features, and orthogonal molecular labels will be needed before it can be considered a broadly general pyroptosis classifier.
 
-- The current implementation is optimized for 2D Incucyte-style phase-contrast imaging.
-
-- The current two-stage stacked pipeline remains limited because pyroptosis was implemented as a second-stage classifier rather than a native detector class, and training was restricted to Bone marrow-derived macrophage images under limited conditions. Thus, this module serves primarily as a proof of concept for extending the core framework.
-
-- Ground-truth generation and biological validation depend on the experimental design described in the manuscript and are not fully reproduced by this repository alone.
 
 ## Citation
 
