@@ -12,7 +12,7 @@
 [black]: https://www.lsuhs.edu/centers/center-for-applied-immunology-and-pathological-processes/bioinformatics-modeling-core
 [black-shield]: https://img.shields.io/badge/LSUHS-CAIPP_Modelling_Core-FFBF00.svg?style=flat&labelColor=purple
 
-DeathScope is a label-free image-analysis pipeline for single-cell detection and phenotyping of programmed cell death in Incucyte phase-contrast time-lapse imaging. This repository contains the public code release associated with the manuscript `DeathScope: A label-free AI framework for single-cell analysis of regulated cell death in Incucyte imaging`.
+DeathScope is a label-free image-analysis pipeline for single-cell detection and phenotyping of programmed cell death in Incucyte phase-contrast time-lapse imaging. This repository contains the public code release associated with the manuscript `DeathScope: a label-free AI workflow for morphology-based profiling of regulated cell death in live-cell imaging`.
 
 The released workflows include:
 
