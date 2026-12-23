@@ -3,7 +3,7 @@ message: "If you use this software, please cite it as below."
 authors:
 - family-names: Jian
 given-names: Wang
-orcid: 
-title: DeathScope: a label-free AI workflow for morphology-based profiling of regulated cell death in live-cell imaging
+orcid: https://orcid.org/0009-0004-0366-706X
+title: "DeathScope: a label-free AI workflow for morphology-based profiling of regulated cell death in live-cell imaging"
 version: Zenodo
 date-released: 2026-12-23
